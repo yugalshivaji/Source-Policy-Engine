@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+google-generativeai
+duckduckgo-search
+python-dotenv
+jinja2
+requests

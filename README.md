@@ -1,4 +1,3 @@
-*Created with [AIPRM Prompt "Readme Generator | Markdown Format | GitHub."](https://www.aiprm.com/prompts/softwareengineering/text-editor/1794387468406222848/)*
 
 # 🌍 Delhi Air Quality Analytics
 
